@@ -1,0 +1,3 @@
+date,machine,material,thickness_mm,layer,mode,speed,power,passes,result,notes
+YYYY-MM-DD,FLUX model,plywood,3,Cut,Cut,,,,,
+YYYY-MM-DD,FLUX model,acrylic,3,Engrave,Engrave,,,,,
